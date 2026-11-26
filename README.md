@@ -165,7 +165,7 @@ Then refresh the tool index per platform:
 | Linux / macOS | `bash skills/scripts/refresh-tool-index.sh` |
 | Kali Linux | `bash kali/scripts/refresh-tool-index.sh` |
 
-Check [skills/tool-index.md](skills/tool-index.md) to see detected tools.
+Run the refresh script above to generate `skills/tool-index.md` locally, then check it to see detected tools. (The generated file is machine-specific and is not committed to the repo — see the [template](skills/tool-index.md.template) for its format.)
 
 Platform-specific docs:
 - **Kali Linux** → [kali/README-kali.md](kali/README-kali.md)
@@ -217,7 +217,7 @@ Platform-specific docs:
 | [skills/SKILL.md](skills/SKILL.md) | Master entry point |
 | [skills/INDEX.md](skills/INDEX.md) | Auto-generated, client-neutral skill navigation index |
 | [skills/config/routing.json](skills/config/routing.json) | **Routing single source of truth** (44 routes, R0–R45 with R42/R43 unused) |
-| [skills/tool-index.md](skills/tool-index.md) | Local tool status (auto-generated) |
+| `skills/tool-index.md` | Local tool status (auto-generated locally, not committed) |
 | [skills/scripts/master-route.ps1](skills/scripts/master-route.ps1) | Windows PRIMARY triage (reads routing.json) |
 | [skills/scripts/master-route.sh](skills/scripts/master-route.sh) | Linux/macOS/Kali PRIMARY triage (same routing.json) |
 | [skills/scripts/case-init.ps1](skills/scripts/case-init.ps1) | Case dir: scope / timeline / workitems (Windows) |
